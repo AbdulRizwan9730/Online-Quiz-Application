@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Quiz Web Application
 
 A comprehensive web application for conducting online quizzes with separate Admin and User portals. Built with Spring Boot backend and React.js frontend.
@@ -312,3 +313,6 @@ A: Verify file format matches the template exactly, including column headers.
 ---
 
 **Made with ❤️ for education and learning**
+=======
+# Online-Quiz-Application
+>>>>>>> 1862a436484d55700f95d768c0ec95b03b507aff
